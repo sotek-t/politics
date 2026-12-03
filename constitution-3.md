@@ -214,4 +214,4 @@ This Constitution shall be placed before the People of the United States for the
 
 Every citizen of the United States shall be obliged to participate in public deliberation as to the adoption of this Constitution. Congress may by law provide how citizens may discharge this duty, and may specify the form that such deliberation is to take.
 
-Whenever any amendments to this Constitution are proposed, by either the House or the Senate, they shall be placed before the People in like manner for a period of seven years, and, if they should secure the approval of a majority of the adult citizens of the United States within that time, shall become a part of this Constitution, valid to all intents and purposes.
+Whenever any amendments to this Constitution are proposed, by a two-thirds vote in either the House or the Senate, they shall be placed before the People in like manner for a period of seven years, and, if they should secure the approval of a majority of the adult citizens of the United States within that time, shall become a part of this Constitution, valid to all intents and purposes.
